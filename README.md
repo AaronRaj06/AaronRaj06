@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Aaron+%F0%9F%91%8B;I+build+systems+from+scratch.;Proxies.+Game+servers.+AI+pipelines.;Every+number+measured.+Every+gap+written+down." alt="typing intro" />
 
-<a href="https://github.com/AaronRaj06?tab=repositories"><img src="https://img.shields.io/badge/repos-19-0d1117?style=flat-square&logo=github" /></a>
+<a href="https://www.linkedin.com/in/aaron-raj-843402331/"><img src="https://img.shields.io/badge/LinkedIn-Aaron%20Raj-0A66C2?style=flat-square&logo=linkedin" /></a>
 <a href="https://github.com/AaronRaj06?tab=followers"><img src="https://img.shields.io/github/followers/AaronRaj06?label=followers&style=flat-square&color=0d1117&logo=github" /></a>
 
 </div>
